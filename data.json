@@ -1,0 +1,29 @@
+[
+    {
+        "id": 942573,
+        "name": "stefek",
+        "surname": "napletowski",
+        "date of birth": "22.12.1945",
+        "grades mathematics": [],
+        "grades polish": [],
+        "grades english": []
+    },
+    {
+        "id": 407984,
+        "name": "bozydar",
+        "surname": "zydowski",
+        "date of birth": "3.09.1945",
+        "grades mathematics": [],
+        "grades polish": [],
+        "grades english": []
+    },
+    {
+        "id": 783871,
+        "name": "daj originalna nazwe",
+        "surname": "analne nazwisko",
+        "date of birth": "4.65.2025",
+        "grades mathematics": [],
+        "grades polish": [],
+        "grades english": []
+    }
+]
